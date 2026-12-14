@@ -8,11 +8,11 @@
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
 
-      version = "0.22.0";
+      version = "0.22.1";
 
       src = pkgs.fetchzip {
         url = "https://github.com/ath31st/boosty_downloader/archive/refs/tags/v${version}.tar.gz";
-        hash = "sha256-QvkHJ3VaihxN/eebCidItjXhiDwv/zh82JFgGeG+WDI=";
+        hash = "sha256-fHgUANMcQ7f09J96wPeXc4Lr02NA3iL1Sbqib6cX0PM=";
         stripRoot = true;
       };
 

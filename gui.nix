@@ -32,7 +32,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   # buildAndTestSubdir = "src-tauri";
 
   # Cargo.lock находится в корне workspace.
-  cargoHash = "sha256-imxRBy2kWc8rIo8NvOnx//N/WZSbN82rFWwUVMW2xDE=";
+  cargoHash = "sha256-85MI/8EpdClQOJwpD5XzR7Xj1f/yo8GyLyFrExQl4pM=";
 
   yarnOfflineCache = fetchYarnDeps {
     yarnLock = "${src}/frontend/yarn.lock";
